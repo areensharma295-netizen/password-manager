@@ -1,0 +1,13 @@
+{
+  "name": "team-task-manager-railway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assignment Team Task Manager static app for Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
